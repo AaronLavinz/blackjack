@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Jack</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header id ="titulo" class="titulo">Black Jack</header>
+
+    <!-- Contenedor principal que centra y limita el ancho de TODO el contenido -->
+    <div class="container">
+
+        <!-- 1. Fila de Botones (Ahora alineada con el resto del contenido) -->
+        <div class="row mt-2">
+            <div class="row mt-2">
+                <!-- col-4 ocupa 4 unidades. offset-4 centra ese bloque de 4 unidades. -->
+                <div id="botones" class="col-4 offset-4 d-flex gap-2">
+                    <!-- <button id="btnNuevoJuego" class="btn btn-danger w-100 flex-fill">Nuevo Juego</button> -->
+                    <button id="btnPedirCarta" class="btn btn-warning w-100 flex-fill">Pedir Carta</button>
+                    <button id="btnDetener" class="btn btn-secondary w-100 flex-fill">Detener</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. Fila del Jugador -->
+        <div class="row">
+            <div class="col">
+                <h1>Jugador 1 - <small id="puntuacionJugador">0</small></h1>
+                <div class="cartas">
+                    <!-- <img class="carta" src="assets/cartas/10C.png"> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. Fila de la Máquina -->
+        <div class="row">
+            <div class="col">
+                <h1>Maquina - <small id="puntuacionMaquina">0</small></h1>
+                <div class="cartas">
+                    <!-- <img class="carta" src="assets/cartas/10C.png"> -->
+                </div>
+            </div>
+        </div>
+
+    </div> <!-- Cierre del container principal -->
+
+    <script src="https://cdn.jsdelivr.net/npm/underscore@1.13.7/underscore-umd-min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
